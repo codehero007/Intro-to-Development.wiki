@@ -10,7 +10,13 @@
 
 ## Prerequisites
 
-**Step 1:** 
+**System requirements:**
+
+
+**Download and install the following:**
+ 
+1. [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
+1. [SSMS](https://visualstudio.microsoft.com/vs/community/)
 
 > Note: use this for a note
 
