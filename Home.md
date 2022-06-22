@@ -21,6 +21,6 @@
 
 > Note: Please make sure your computer meets the system requirements and have installed the software before continuing. 
 
-`this is code right here`
-
 ## C#
+
+`string item = "some text";`
