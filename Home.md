@@ -3,10 +3,10 @@
 ##### Table of Contents
 
 1. [Prerequisites](#Prerequisites)
-1. [C#](#C)
-1. [HTML](#HTML)
-1. [JavaScript](#JavaScript)
-1. [CSS](#CSS)
+1. [Introduction to C#](#C)
+1. [Introduction to HTML](#HTML)
+1. [Introduction to JavaScript](#JavaScript)
+1. [Introduction to CSS](#CSS)
 
 ## Prerequisites
 
