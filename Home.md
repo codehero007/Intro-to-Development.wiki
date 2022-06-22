@@ -16,9 +16,10 @@
 **Download and install the following:**
  
 1. [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
+    * Make sure **ASP.NET and web development** option is selected to be install
 1. [SSMS](https://visualstudio.microsoft.com/vs/community/)
 
-> Note: use this for a note
+> Note: please make sure your computer meets the system requirements and have installed the software before continuing. 
 
 `this is code right here`
 
