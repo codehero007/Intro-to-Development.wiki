@@ -19,7 +19,7 @@
  
 1. [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
     * Make sure **ASP.NET and web development** option is selected to be install
-1. [SSMS](https://visualstudio.microsoft.com/vs/community/)
+1. [SQL Server Management Studio (SSMS)](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16)
 
 > Note: Please make sure your computer meets the system requirements and have installed the software before continuing. 
 
