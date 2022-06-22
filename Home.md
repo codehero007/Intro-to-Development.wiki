@@ -3,7 +3,7 @@
 ##### Table of Contents
 
 1. [Prerequisites](#Prerequisites)
-1. [Intro to C#](#C)
+1. [Intro to C#](#Intro-to-C)
 1. [Intro to HTML](#HTML)
 1. [Intro to JavaScript](#JavaScript)
 1. [Intro to CSS](#CSS)
