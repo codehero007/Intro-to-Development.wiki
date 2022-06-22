@@ -12,6 +12,8 @@
 
 **System requirements:**
 
+1. Windows 10 operating system
+1. 8.35 GB of storage available
 
 **Download and install the following:**
  
@@ -23,4 +25,6 @@
 
 ## C#
 
-`string item = "some text";`
+```csharp
+var message = "This is a message";
+```
