@@ -3,10 +3,10 @@
 ##### Table of Contents
 
 1. [Prerequisites](#Prerequisites)
-1. [Introduction to C#](#C)
-1. [Introduction to HTML](#HTML)
-1. [Introduction to JavaScript](#JavaScript)
-1. [Introduction to CSS](#CSS)
+1. [Intro to C#](#C)
+1. [Intro to HTML](#HTML)
+1. [Intro to JavaScript](#JavaScript)
+1. [Intro to CSS](#CSS)
 
 ## Prerequisites
 
@@ -25,7 +25,7 @@
 
 > Note: Please make sure your computer meets the system requirements and have installed the software before continuing. 
 
-## C#
+## Intro to C#
 
 ```csharp
 var message = "This is a message";
