@@ -14,6 +14,7 @@
 
 1. Windows 10 operating system
 1. 8.35 GB of storage available
+1. Google Chrome or Microsoft Edge browser
 
 **Download and install the following:**
  
