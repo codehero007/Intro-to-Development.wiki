@@ -2,7 +2,7 @@
 
 ***
 
-1. [C#](https://github.com/codehero007/intro-to-development#C)
+1. [C#](https://github.com/codehero007/intro-to-development/wiki#C)
 1. HTML
 1. JavaScript
 1. CSS
