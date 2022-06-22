@@ -3,6 +3,6 @@
 ***
 
 1. [C#](https://github.com/codehero007/intro-to-development/wiki#C)
-1. HTML
-1. JavaScript
-1. CSS
+1. [HTML](https://github.com/codehero007/intro-to-development/wiki#HTML)
+1. [JavaScript](https://github.com/codehero007/intro-to-development/wiki#JavaScript)
+1. [CSS](https://github.com/codehero007/intro-to-development/wiki#CSS)
