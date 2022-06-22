@@ -19,7 +19,7 @@
     * Make sure **ASP.NET and web development** option is selected to be install
 1. [SSMS](https://visualstudio.microsoft.com/vs/community/)
 
-> Note: please make sure your computer meets the system requirements and have installed the software before continuing. 
+> Note: Please make sure your computer meets the system requirements and have installed the software before continuing. 
 
 `this is code right here`
 
