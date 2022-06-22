@@ -9,4 +9,4 @@
 
 `this is code right here`
 
-> this is block code
+> Note: use this for a note
