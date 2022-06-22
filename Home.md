@@ -7,6 +7,5 @@
 1. [JavaScript](https://github.com/codehero007/intro-to-development/wiki#JavaScript)
 1. [CSS](https://github.com/codehero007/intro-to-development/wiki#CSS)
 
-`this is code right here`
-
 > Note: use this for a note
+`this is code right here`
