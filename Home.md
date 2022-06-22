@@ -1,6 +1,6 @@
 **Welcome to the Intro to Development Bootcamp wiki!**
 
-Table of Contents
+### Table of Contents
 
 1. [C#](#C)
 1. [HTML](#HTML)
