@@ -33,7 +33,7 @@
 1. Add **DemoApp** as a project name, then click **Next**.
 1. On **Additional Information**, select **.NET 6.0** as the framework, then click **Create**.
 ![devenv_j9N89QvClB](https://user-images.githubusercontent.com/107969471/175436251-ddb43df4-e103-4f10-bff0-16667eae9535.png)
-> Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio 2022**.
+> Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio 2022** before proceeding to the next steps.
 
 ```csharp
 var message = "This is a message";
