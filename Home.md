@@ -37,6 +37,7 @@
 > Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio Community 2022** (or a later version) before proceeding to the next steps.
 1. Start your application by pressing run button to make sure it compiles successfully.
 ![devenv_75dqmcPNjv](https://user-images.githubusercontent.com/107969471/175438168-76d69422-5bb2-4767-beb7-bba467e00d71.gif)
+> Note: Starting the application for the first time will prompt you to trust the SSL certificate. Click yes on the next two screens. After that, a browser window will automatically pop up where you might have to **Continue to localhost (unsafe)** since we do not have 
 
 ```csharp
 var message = "This is a message";
