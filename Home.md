@@ -28,7 +28,7 @@
 ## Intro to C#
 
 **Step 1:**
-Open visual studio and create a new project and select **ASP.NET Core Web App** template and click next.
+Open visual studio. Create a new project, select **ASP.NET Core Web App** template and click next.
 ![devenv_7EDgF3mDfr](https://user-images.githubusercontent.com/107969471/175435372-40cc8077-53d0-4298-be8d-930a24c89fc2.png)
 
 ```csharp
