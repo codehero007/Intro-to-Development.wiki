@@ -19,8 +19,8 @@
 
 **Download and install the following:**
  
-1. [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)
-    * Make sure **ASP.NET and web development** option is selected to be install
+1. [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) (or later)
+    * Make sure **ASP.NET and web development** option is selected during the installation process
 1. [SQL Server Management Studio (SSMS)](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16)
 
 > Note: Please make sure your computer meets the system requirements and have installed the software before continuing. 
@@ -33,7 +33,7 @@
 1. Add **DemoApp** as a project name, then click **Next**.
 1. On **Additional Information**, select **.NET 6.0** as the framework, then click **Create**.
 ![devenv_j9N89QvClB](https://user-images.githubusercontent.com/107969471/175436251-ddb43df4-e103-4f10-bff0-16667eae9535.png)
-> Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio 2022** before proceeding to the next steps.
+> Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio Community 2022** (or a later version) before proceeding to the next steps.
 
 ```csharp
 var message = "This is a message";
