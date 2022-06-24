@@ -19,7 +19,7 @@
 
 **Download and install the following:**
  
-1. [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
+1. [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)
     * Make sure **ASP.NET and web development** option is selected to be install
 1. [SQL Server Management Studio (SSMS)](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16)
 
