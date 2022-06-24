@@ -30,7 +30,8 @@
 **Step 1: Create a web app**
 1. Open visual studio. Create a new project, select **ASP.NET Core Web App** template, then click **Next**.
 ![devenv_7EDgF3mDfr](https://user-images.githubusercontent.com/107969471/175435372-40cc8077-53d0-4298-be8d-930a24c89fc2.png)
-1. Add **DemoApp** as a project name, then click **Next**.
+1. Add **DemoApp** as a project name, save to your desired location, then click **Next**.
+![devenv_R9mswrQNak](https://user-images.githubusercontent.com/107969471/175437732-5fa4a4e4-7b2b-4de8-a2ef-3158822e34e5.png)
 1. On **Additional Information**, select **.NET 6.0** as the framework, then click **Create**.
 ![devenv_j9N89QvClB](https://user-images.githubusercontent.com/107969471/175436251-ddb43df4-e103-4f10-bff0-16667eae9535.png)
 > Note: If **.NET 6.0** is not available, you probably have an older version of Visual Studio and might not be able to complete the lab. Please make sure you install **Visual Studio Community 2022** (or a later version) before proceeding to the next steps.
