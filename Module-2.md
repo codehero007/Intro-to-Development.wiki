@@ -3,6 +3,7 @@
 ## Table of Contents
 
 1. [Variables](#Variables)
+1. [Methods](#Methods)
 1. [Classes](#Classes)
 1. [Methods](#Methods)
 1. [Intro to JavaScript](#Intro-to-JavaScript)
@@ -15,14 +16,16 @@
 ```csharp
 var message = "This is a message";
 ```
-## Variables
+
+## Methods
 
 **Step 1: Add the following code:**
 
 ```csharp
 var message = "This is a message";
 ```
-## Methods
+
+## Variables
 
 **Step 1: Add the following code:**
 
