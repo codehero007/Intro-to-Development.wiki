@@ -40,7 +40,3 @@
 > Note: Starting the application for the first time will prompt you to trust the SSL certificate. Click yes on the next two screens. After that, a browser window will automatically pop up and you might have to **Continue to localhost (unsafe)**, since on **Step 3** we left **Configure for HTTPS** selected by default. _You're encouraged to read up on SSL, HTTPS, and localhost on your own time._
 5. After the home page loads, press the **Stop Debugging** button.
 ![devenv_KCPhtWjwYU](https://user-images.githubusercontent.com/107969471/175440576-9847be75-6735-4c66-ab7b-745a5b933daf.png)
-
-```csharp
-var message = "This is a message";
-```
