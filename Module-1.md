@@ -25,7 +25,7 @@
 
 > Note: Please make sure your computer meets the system requirements and have installed the software before continuing.
 
-## Intro to C#
+## Create a Project#
 
 **Step 1: Create a web app**
 1. Open visual studio. Create a new project, select **ASP.NET Core Web App** template, then click **Next**.
