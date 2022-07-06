@@ -1,6 +1,6 @@
 **Welcome to the Intro to Development Bootcamp wiki!**
 
-##### Table of Contents
+## Table of Contents
 
 1. [Prerequisites](#Prerequisites)
 1. [Intro to C#](#Intro-to-C)
