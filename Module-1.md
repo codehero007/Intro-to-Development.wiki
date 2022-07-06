@@ -1,4 +1,4 @@
-Welcome to **Intro to Development: Lesson 1.**
+Module 1: **Getting Started**
 
 ## Table of Contents
 
