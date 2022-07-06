@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Prerequisites](#Prerequisites)
+1. [Variables](#Variables)
 1. [Intro to C#](#Intro-to-C)
 1. [Intro to HTML](#Intro-to-HTML)
 1. [Intro to JavaScript](#Intro-to-JavaScript)
