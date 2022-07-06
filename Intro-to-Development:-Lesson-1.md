@@ -1,4 +1,4 @@
-Welcome to **Intro to Development: C#, JavaScript, HTML, CSS Bootcamp!**
+Welcome to **Intro to Development: Lesson 1.**
 
 ## Table of Contents
 
