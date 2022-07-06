@@ -7,7 +7,8 @@
 1. [Variables](#Variables)
 1. [Data Types](#Data-Types)
 1. [Operations](#Operations)
-1. [Intro to CSS](#Intro-to-CSS)
+1. [Lists](#Lists)
+1. [Arrays](#Arrays)
 
 ## Classes
 
@@ -42,6 +43,22 @@ var message = "This is a message";
 ```
 
 ## Operations
+
+**Step 1: Add the following code:**
+
+```csharp
+var message = "This is a message";
+```
+
+## Lists
+
+**Step 1: Add the following code:**
+
+```csharp
+var message = "This is a message";
+```
+
+## Arrays
 
 **Step 1: Add the following code:**
 
