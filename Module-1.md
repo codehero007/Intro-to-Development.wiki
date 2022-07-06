@@ -1,4 +1,4 @@
-Module 1: **Getting Started**
+# Module 1: **Getting Started**
 
 ## Table of Contents
 
