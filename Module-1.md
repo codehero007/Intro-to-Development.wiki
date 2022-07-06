@@ -27,7 +27,7 @@
 
 ## Create a Project
 
-**Step 1: Create a web app**
+**Step 1: Create a web app project**
 1. Open visual studio. Create a new project, select **ASP.NET Core Web App** template, then click **Next**.
 ![devenv_7EDgF3mDfr](https://user-images.githubusercontent.com/107969471/175435372-40cc8077-53d0-4298-be8d-930a24c89fc2.png)
 2. Add **DemoApp** as a project name, save to your desired location, then click **Next**.
