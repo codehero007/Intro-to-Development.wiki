@@ -1,4 +1,4 @@
-**Welcome to the Intro to Development Bootcamp wiki!**
+Welcome to **Intro to Development: C#, JavaScript, HTML, CSS Bootcamp!**
 
 ## Table of Contents
 
